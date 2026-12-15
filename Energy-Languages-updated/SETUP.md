@@ -38,3 +38,6 @@ in Energy-Languages-updated/Energy-Languages-updated/
 sudo -s
 
 python3 compile_all.py measure
+
+### move csv from test pc to data collector
+scp user01@192.168.50.??:Energy-Languages-updated/Energy-Languages-updated/stress-ng/stress-ng-??.csv .
