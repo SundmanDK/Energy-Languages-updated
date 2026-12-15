@@ -106,7 +106,7 @@ int main (int argc, char **argv)
 	rapl_before(fp,core);
 	system("pwd");
 	system(start_msg); 	
-        system(command);
+  system(command);
 	system(end_msg); 	
 
 	rapl_after(fp,core);
