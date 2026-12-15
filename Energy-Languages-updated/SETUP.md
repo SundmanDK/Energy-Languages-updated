@@ -34,4 +34,5 @@ In the main.c file fix the "pc_identifier" varible to be the unique digits of th
 
 ## run tests
 in Energy-Languages-updated/Energy-Languages-updated/
+
 python3 make measure compile_all.py
