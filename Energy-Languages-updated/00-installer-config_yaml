@@ -1,0 +1,8 @@
+network:
+  version: 2
+  wifis:
+    wlp0s20f3:
+      access-points:
+        Chewt:
+          password: wm5n79p-y8b
+      dhcp4: true
