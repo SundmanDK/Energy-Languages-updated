@@ -30,3 +30,8 @@ python3 -m venv /tmp/vxpy
 4. Assign pc identifier to output message
 
 In the main.c file fix the "pc_identifier" varible to be the unique digits of the pc's ip.
+
+
+## run tests
+in Energy-Languages-updated/Energy-Languages-updated/
+python3 make measure compile_all.py
